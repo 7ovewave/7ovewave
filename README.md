@@ -1,6 +1,6 @@
 <div align="center">  
 
-![](https://img.shields.io/github/followers/MYDEARESTST4R?style=for-the-badge&label=나의+수많은솔+권&labelColor=ffe373&color=ffefad)
+![](https://img.shields.io/github/followers/7ovewave?style=for-the-badge&label=나의+수많은솔+권&labelColor=ffe373&color=ffefad)
 
 <div align="center">
 
